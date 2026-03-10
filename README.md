@@ -2,10 +2,10 @@
 
 Repositorio de práctica para aprender a trabajar con Git.
 
-Contiene ejercicios de:
-- ramas
-- commits
-- fusiones
-- resolución de conflictos
-
-Todo el contenido está basado en archivos de texto sobre viajes.
+Tareas recomendadas:
+- crear una rama personal
+- modificar archivos de texto
+- hacer varios commits
+- fusionar la rama itinerarios
+- resolver un conflicto
+- subir la rama al remoto
