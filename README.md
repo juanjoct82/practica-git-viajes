@@ -2,9 +2,10 @@
 
 Repositorio de práctica para aprender a trabajar con Git.
 
-Objetivos:
-- crear ramas
-- hacer commits
-- fusionar ramas
-- resolver conflictos
-- consultar el historial
+Contiene ejercicios de:
+- ramas
+- commits
+- fusiones
+- resolución de conflictos
+
+Todo el contenido está basado en archivos de texto sobre viajes.
